@@ -1,0 +1,13 @@
+# Backend junk
+/backend/target
+/backend/.idea
+/backend/*.iml
+
+# Chrome extension build artifacts (if any)
+/chrome-extension/dist
+/chrome-extension/node_modules
+
+# Editor/system junk
+.vscode
+.DS_Store
+*.log
